@@ -25,7 +25,7 @@
 > step 1. `conda deactivate`  # 가상환경 비활성화 (필수!)  
 > step 2. `conda remove --name "가상환경이름"`  # 가상환경 삭제  
 
-*[ref] : https://aoc55.tistory.com/7
+*[ref] : https://aoc55.tistory.com/7  
 
 
 ***
@@ -35,5 +35,7 @@
 > step 1. Open cmd(win) or terminal(mac)  
 > step 2. `pip install PyQt5`  # PyQt5 라이브러리 설치  
 > step 3. `pip install pyqt5-tools`  # QT개발 응용 툴 설치  
+
+*[ref] https://jeongbang.tistory.com/m/3  
 
 
