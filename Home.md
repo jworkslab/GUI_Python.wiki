@@ -1,4 +1,4 @@
-Welcome to the GUI_Python wiki!
+Welcome to the GUI_Python with PyQt5 wiki!
 
 ### Git Command Line
 
