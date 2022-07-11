@@ -22,7 +22,7 @@
 > step 7. `conda activate "가상환경이름"`  # 가상환경 활성화  
 > step 8. `conda info --evns`  # 가상환경 생성 및 활성화 확인  
 
-### 아나콘다 가상환경 삭제
+### II. 아나콘다 가상환경 삭제
 > step 1. `conda deactivate`  # 가상환경 비활성화 (필수!)  
 > step 2. `conda remove --name "가상환경이름"`  # 가상환경 삭제  
 
@@ -32,7 +32,7 @@
 ***
 
 
-### II. Install PyQt5  
+### III. Install PyQt5  
 > step 1. Open cmd(win) or terminal(mac)  
 > step 2. `pip install PyQt5`  # PyQt5 라이브러리 설치  
 > step 3. `pip install pyqt5-tools`  # QT개발 응용 툴 설치  
@@ -43,7 +43,7 @@
 ***
 
 
-### III. VSCode 에서 Anaconda 연동  
+### IV. VSCode 에서 Anaconda 연동  
 > step 1. ctl + shift + p (또는, cmd + shift + p) 클릭 후, `Python:Select Interperter` 선택  
 > step 2. 생성한 환경 선택  
 >        (ex. `Python 3.9.7 ('GUI_python') Conda`)
