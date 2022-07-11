@@ -1,6 +1,6 @@
 Welcome to the GUI_Python wiki!
 
-### Editing Git Command LInes
+### Git Command LInes
 
 `git init`  
 `git add .`  
