@@ -10,7 +10,7 @@
 ***
 
 
-### Intall Anaconda  
+### I. Intall Anaconda  
 > step 1. download anaconda (https://www.anaconda.com)  
 > step 2. `conda --version`  # 아나콘다 버전 확인  
 > step 3. `conda update conda`  # 아나콘다 최신버전 업데이트
@@ -32,7 +32,7 @@
 ***
 
 
-### Install PyQt5  
+### II. Install PyQt5  
 > step 1. Open cmd(win) or terminal(mac)  
 > step 2. `pip install PyQt5`  # PyQt5 라이브러리 설치  
 > step 3. `pip install pyqt5-tools`  # QT개발 응용 툴 설치  
@@ -43,7 +43,7 @@
 ***
 
 
-### VSCode 에서 Anaconda 연동  
+### III. VSCode 에서 Anaconda 연동  
 > step 1. ctl + shift + p (또는, cmd + shift + p) 클릭 후, `Python:Select Interperter` 선택  
 > step 2. 생성한 환경 선택  
 >        (ex. `Python 3.9.7 ('GUI_python') Conda`)
